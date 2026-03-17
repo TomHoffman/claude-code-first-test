@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Learning Cards</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #282828;
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 1200px;
+      margin: 0 auto;
+      padding: 48px 0;
+    }
+
+    .card-row {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .card {
+      position: relative;
+      width: 321px;
+      height: 416px;
+      border-radius: 16px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .card--yellow  { background-color: #f1efcf; }
+    .card--purple  { background-color: #c7c3e5; }
+    .card--green   { background-color: #e2f4cb; }
+    .card--peach   { background-color: #ffe3c2; }
+
+    .card__image-wrapper {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      width: 289px;
+      height: 210px;
+      background-color: rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card__image-wrapper img {
+      width: 241px;
+      height: 162px;
+      object-fit: contain;
+    }
+
+    .card__title {
+      position: absolute;
+      top: 242px;
+      left: 24px;
+      font-size: 36px;
+      font-weight: 400;
+      color: #000;
+      white-space: nowrap;
+      line-height: 1;
+    }
+
+    .card__body {
+      position: absolute;
+      top: 286px;
+      left: 24px;
+      width: 250px;
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.4;
+      color: #000;
+    }
+
+    .card__link {
+      position: absolute;
+      top: 371px;
+      left: 24px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      color: #000;
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+
+    .card__link svg {
+      width: 18px;
+      height: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+  <div class="card-row">
+
+    <!-- Card 1 -->
+    <div class="card card--yellow">
+      <div class="card__image-wrapper">
+        <img src="https://www.figma.com/api/mcp/asset/389bc676-e57f-4ff4-a61d-05efe317aba7" alt="">
+      </div>
+      <p class="card__title">Card 1</p>
+      <p class="card__body">Qui voluptatem vel sit aut quod perferendis aliquam numquam.</p>
+      <a class="card__link" href="#">
+        view
+        <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 13L13 5M13 5H7M13 5V11" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card card--purple">
+      <div class="card__image-wrapper">
+        <img src="https://www.figma.com/api/mcp/asset/389bc676-e57f-4ff4-a61d-05efe317aba7" alt="">
+      </div>
+      <p class="card__title">Card 2</p>
+      <p class="card__body">Qui voluptatem vel sit aut quod perferendis aliquam numquam.</p>
+      <a class="card__link" href="#">
+        view
+        <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 13L13 5M13 5H7M13 5V11" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card card--green">
+      <div class="card__image-wrapper">
+        <img src="https://www.figma.com/api/mcp/asset/389bc676-e57f-4ff4-a61d-05efe317aba7" alt="">
+      </div>
+      <p class="card__title">Card 3</p>
+      <p class="card__body">Qui voluptatem vel sit aut quod perferendis aliquam numquam.</p>
+      <a class="card__link" href="#">
+        view
+        <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 13L13 5M13 5H7M13 5V11" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card card--peach">
+      <div class="card__image-wrapper">
+        <img src="https://www.figma.com/api/mcp/asset/389bc676-e57f-4ff4-a61d-05efe317aba7" alt="">
+      </div>
+      <p class="card__title">Card 4</p>
+      <p class="card__body">Qui voluptatem vel sit aut quod perferendis aliquam numquam.</p>
+      <a class="card__link" href="#">
+        view
+        <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 13L13 5M13 5H7M13 5V11" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+  </div>
+  </div>
+</body>
+</html>
